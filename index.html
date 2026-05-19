@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta author="Carson Alder">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Tower Defense</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id= "titleScreen">
+        <h1>Full Tower Defense</h1>
+        <p>The House always wins!</p>
+        <button id="startButton">Start Game</button>
+    </div>
+
+    <div id="levelSelectHomeLobby">
+        <h2>Level Select</h2>
+        <button class="levelButton" data-level="1">Level 1 Roulette</button>
+        <button class="levelButton" data-level="2">Level 2 Blackjack</button>
+        <button class="levelButton" data-level="3">Level 3 Dice</button>
+    </div>
+
+    <div id="gameContainer" style="display: none;">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="ui">
+            <p id="money">Money: $1000</p>
+            <p id="lives">Lives: 100</p>
+            <button id="tower1">Buy Tower 1 ($100)</button>
+            <button id="tower2">Buy Tower 2 ($200)</button>
+            <button id="tower3">Buy Tower 3 ($300)</button>
+        </div>
+    </div>
+</body>
+</html>
